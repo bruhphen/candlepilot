@@ -1,0 +1,5 @@
+# CandlePilot core needs NOTHING extra — scanner.py, timemachine.py and
+# risk.py use only the Python standard library.
+#
+# Optional, only if you want to download live candles instead of using a CSV:
+# yfinance>=0.2
